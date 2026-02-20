@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./dist/css/main.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Tip calculator app</title>
+  </head>
+  <body>
+    <figure class="logo"><img src="./src/images/logo.svg" alt="logo" /></figure>
+    <main>
+      <section class="section-one">
+        <div class="container">
+          <label for="bill">Bill</label>
+          <div class="error-container">
+            <span class="messages" id="bill-errors"></span>
+          </div>
+          <!-- <span class="messages" id="bill-errors"></span> -->
+          <div class="input-wrapper">
+            <img
+              src="./src/images/icon-dollar.svg"
+              alt="dollar-image"
+              class="dollar"
+            />
+            <input
+              type="text"
+              id="bill"
+              name="bill-value"
+              class="billing"
+              placeholder="0"
+            />
+          </div>
+        </div>
+        <div class="tipping-container">
+          <label for="tip">select tip %</label>
+          <ul class="tipping-list" id="tip">
+            <li class="tip"><button class="tip-button" id="5">5%</button></li>
+            <li class="tip"><button class="tip-button" id="10">10%</button></li>
+            <li class="tip"><button class="tip-button" id="15">15%</button></li>
+            <li class="tip"><button class="tip-button" id="25">25%</button></li>
+            <li class="tip"><button class="tip-button" id="50">50%</button></li>
+            <li class="tip" id="tip">
+              <input type="text" placeholder="Custom" id="custom" />
+            </li>
+          </ul>
+        </div>
+        <div class="container">
+          <label for="people">Number of people</label>
+          <div class="error-container">
+            <span class="messages" id="persons-errors"></span>
+          </div>
+          <div class="input-wrapper">
+            <img
+              src="./src/images/icon-person.svg"
+              alt="person-image"
+              class="person"
+            />
+            <input
+              type="text"
+              id="people"
+              name="amount of people"
+              class="Number-person"
+              placeholder="0"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section-two">
+        <div class="display person">
+          <div class="description">
+            <h1>Tip Amount</h1>
+            <p>/ person</p>
+          </div>
+          <div class="value" id="showPersonTipping">0</div>
+        </div>
+        <div class="display total">
+          <div class="description">
+            <h1>Total Amount</h1>
+            <p>/ person</p>
+          </div>
+          <div class="value" id="showTotalTipping">0</div>
+        </div>
+        <button class="reset" id="reset-btn">RESET</button>
+      </section>
+    </main>
+  </body>
+  <script defer src="./src/js/main.js"></script>
+</html>
+
+<!-- Bill
+
+  Select Tip %
+  5%
+  10%
+  15%
+  25%
+  50%
+  Custom
+
+  Number of People
+
+  Tip Amount
+  / person
+
+  Total
+  / person
+
+  Reset -->
